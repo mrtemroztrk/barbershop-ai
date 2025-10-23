@@ -1,0 +1,40 @@
+{
+  "campaigns": [
+    {
+      "id": "welcome_new",
+      "name": "Yeni Müşteri Karşılama",
+      "target_segment": "yeni_musteri",
+      "message": "🎉 **Hoş Geldiniz!**\n\nİlk ziyaretiniz için teşekkürler! Size özel %15 indirim kuponu:\n\n🎁 **İNDİRİM15**\n\nBu kuponu bir sonraki randevunuzda kullanabilirsiniz.\n\n📅 Randevu almak için: {appointment_link}",
+      "active": true,
+      "trigger_days": 1,
+      "max_sends": 1
+    },
+    {
+      "id": "comeback_offer",
+      "name": "Geri Dönüş Teklifi",
+      "target_segment": "kayip_musteri",
+      "message": "😔 **Sizi özledik!**\n\nUzun zamandır görmediğimiz değerli müşterimiz, size özel %20 indirim!\n\n🎁 **GERİDÖN20**\n\n✨ **Sadece bu ay geçerli!**\n\n📅 Hemen randevu alın: {appointment_link}",
+      "active": true,
+      "trigger_days": 90,
+      "max_sends": 2
+    },
+    {
+      "id": "loyalty_upgrade",
+      "name": "Sadakat Seviye Yükseltme",
+      "target_segment": "sadik_musteri",
+      "message": "🏆 **VIP Müşterimiz!**\n\nSadık müşterimiz olduğunuz için özel VIP avantajlar:\n\n💎 Öncelikli randevu\n🎁 Her 5. hizmet ücretsiz\n💇‍♂️ Ücretsiz cilt bakımı\n\n📞 Bizi arayın: {phone}",
+      "active": true,
+      "trigger_days": 30,
+      "max_sends": 1
+    },
+    {
+      "id": "product_recommendation",
+      "name": "Ürün Önerisi",
+      "target_segment": "all",
+      "message": "🧴 **Size Özel Ürün Önerileri**\n\nSaç tipinize uygun profesyonel ürünler:\n\n{product_recommendations}\n\n🛒 Online sipariş: {website}\n💡 Ürün danışmanlığı için bize yazın!",
+      "active": true,
+      "trigger_days": 14,
+      "max_sends": 3
+    }
+  ]
+}

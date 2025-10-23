@@ -1,0 +1,56 @@
+{
+  "loyalty_program": {
+    "name": "Berber VIP Club",
+    "point_system": {
+      "sac_kesim": 10,
+      "sakal_kesim": 5,
+      "sac_sakal_kombo": 12,
+      "cilt_bakim": 20,
+      "urun_satisi": 3
+    },
+    "rewards": [
+      {
+        "id": "r001",
+        "name": "Ücretsiz Saç Yıkama",
+        "required_points": 50,
+        "description": "Bir sonraki ziyaretinizde ücretsiz saç yıkama hizmeti"
+      },
+      {
+        "id": "r002",
+        "name": "%20 İndirim",
+        "required_points": 100,
+        "description": "Tüm hizmetlerde %20 indirim"
+      },
+      {
+        "id": "r003",
+        "name": "Ücretsiz Sakal Kesimi",
+        "required_points": 150,
+        "description": "Ücretsiz sakal kesimi ve düzeltme"
+      },
+      {
+        "id": "r004",
+        "name": "VIP Cilt Bakımı",
+        "required_points": 300,
+        "description": "Premium cilt bakım paketi ücretsiz"
+      }
+    ]
+  },
+  "customer_segments": {
+    "yeni_musteri": {
+      "description": "İlk kez gelen müşteriler",
+      "criteria": "visit_count <= 1"
+    },
+    "sadik_musteri": {
+      "description": "Düzenli gelen müşteriler",
+      "criteria": "visit_count >= 5 AND last_visit <= 30 days"
+    },
+    "kayip_musteri": {
+      "description": "Uzun süredir gelmeyen müşteriler",
+      "criteria": "last_visit > 90 days AND visit_count >= 2"
+    },
+    "vip_musteri": {
+      "description": "VIP müşteriler",
+      "criteria": "total_spent >= 1000 OR loyalty_points >= 500"
+    }
+  }
+}

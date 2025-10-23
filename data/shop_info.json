@@ -1,0 +1,31 @@
+{
+  "shop_info": {
+    "name": "Berber Salonu",
+    "address": "İstanbul, Ataşehir, İçerenköy mahallesi, kayışdağı caddesi, Acıbadem Üniversitesi yakını, Berber Salonu",
+    "phone": "+90 555 123 45 67",
+    "email": "info@berber-salonu.com",
+    "website": "https://berber-salonu.com",
+    "appointment_link": "https://berber-salonu.com/randevu",
+    "working_hours": {
+      "pazartesi": "09:00-19:00",
+      "salı": "09:00-19:00",
+      "çarşamba": "09:00-19:00",
+      "perşembe": "09:00-19:00",
+      "cuma": "09:00-19:00",
+      "cumartesi": "09:00-18:00",
+      "pazar": "Kapalı"
+    },
+    "social_media": {
+      "instagram": "@berber_salonu",
+      "facebook": "BerberSalonu",
+      "whatsapp": "+90 555 123 45 67"
+    },
+    "features": [
+      "Profesyonel saç kesimi",
+      "Sakal düzeltme",
+      "Cilt bakımı",
+      "Gelin damat paketi",
+      "Premium ürün satışı"
+    ]
+  }
+}

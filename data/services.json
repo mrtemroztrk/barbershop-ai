@@ -1,0 +1,40 @@
+{
+  "services": {
+    "saç_kesim": {
+      "name": "Saç Kesimi",
+      "price": 80,
+      "duration": 30,
+      "description": "Profesyonel saç kesimi ve şekillendirme"
+    },
+    "sakal_kesim": {
+      "name": "Sakal Kesimi",
+      "price": 40,
+      "duration": 20,
+      "description": "Sakal düzeltme ve şekillendirme"
+    },
+    "saç_sakal_kombo": {
+      "name": "Saç + Sakal Kombos",
+      "price": 100,
+      "duration": 45,
+      "description": "Saç kesimi + sakal kesimi kombine paket"
+    },
+    "saç_yıkama": {
+      "name": "Saç Yıkama",
+      "price": 25,
+      "duration": 15,
+      "description": "Şampuan ve saç bakımı"
+    },
+    "cilt_bakım": {
+      "name": "Cilt Bakımı",
+      "price": 150,
+      "duration": 60,
+      "description": "Yüz temizliği ve cilt bakımı"
+    },
+    "gelin_damat": {
+      "name": "Gelin Damat Paketi",
+      "price": 250,
+      "duration": 90,
+      "description": "Özel gün için komple bakım paketi"
+    }
+  }
+}

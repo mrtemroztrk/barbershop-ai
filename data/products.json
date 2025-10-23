@@ -1,0 +1,100 @@
+{
+  "products": [
+    {
+      "id": "p001",
+      "name": "Organik Erkek Şampuanı",
+      "category": "saç_bakım",
+      "price": 85.00,
+      "description": "Yağlı saçlar için özel formülü ile günlük kullanıma uygun organik şampuan",
+      "suitable_for": ["yağlı_saç", "normal_saç"],
+      "hair_type": ["yağlı", "normal"],
+      "skin_type": ["all"],
+      "stock": 50,
+      "purchase_link": "https://berber-salonu.com/urun/organik-erkek-sampuani"
+    },
+    {
+      "id": "p002",
+      "name": "Nemlendirici Saç Kremi",
+      "category": "saç_bakım",
+      "price": 65.00,
+      "description": "Kuru ve yıpranmış saçlar için yoğun nemlendirici bakım kremi",
+      "suitable_for": ["kuru_saç", "yıpranmış_saç"],
+      "hair_type": ["kuru", "yıpranmış"],
+      "skin_type": ["all"],
+      "stock": 30,
+      "purchase_link": "https://berber-salonu.com/urun/nemlendirici-sac-kremi"
+    },
+    {
+      "id": "p003",
+      "name": "Premium Saç Wax'ı",
+      "category": "şekillendirme",
+      "price": 95.00,
+      "description": "Güçlü tutuş ve doğal parlaklık için premium saç wax'ı",
+      "suitable_for": ["styling", "strong_hold"],
+      "hair_type": ["all"],
+      "skin_type": ["all"],
+      "stock": 25,
+      "purchase_link": "https://berber-salonu.com/urun/premium-sac-waxi"
+    },
+    {
+      "id": "p004",
+      "name": "Doğal Sakal Yağı",
+      "category": "sakal_bakım",
+      "price": 120.00,
+      "description": "Argan ve jojoba yağı ile zenginleştirilmiş doğal sakal bakım yağı",
+      "suitable_for": ["sakal_bakım", "nemlendirme"],
+      "hair_type": ["all"],
+      "skin_type": ["hassas", "normal", "kuru"],
+      "stock": 40,
+      "purchase_link": "https://berber-salonu.com/urun/dogal-sakal-yagi"
+    },
+    {
+      "id": "p005",
+      "name": "Sakal Şampuanı",
+      "category": "sakal_bakım",
+      "price": 75.00,
+      "description": "Sakal için özel formülü ile temizleyici ve yumuşatıcı şampuan",
+      "suitable_for": ["sakal_temizlik"],
+      "hair_type": ["all"],
+      "skin_type": ["all"],
+      "stock": 35,
+      "purchase_link": "https://berber-salonu.com/urun/sakal-sampuani"
+    },
+    {
+      "id": "p006",
+      "name": "Aftershave Balm",
+      "category": "tıraş_bakım",
+      "price": 90.00,
+      "description": "Tıraş sonrası cildi rahatlatıcı ve nemlendirici balm",
+      "suitable_for": ["tıraş_sonrası"],
+      "hair_type": ["all"],
+      "skin_type": ["hassas", "normal"],
+      "stock": 20,
+      "purchase_link": "https://berber-salonu.com/urun/aftershave-balm"
+    },
+    {
+      "id": "p007",
+      "name": "Saç Jeli - Güçlü Tutuş",
+      "category": "şekillendirme",
+      "price": 55.00,
+      "description": "Tüm gün süren güçlü tutuş için profesyonel saç jeli",
+      "suitable_for": ["styling", "strong_hold"],
+      "hair_type": ["all"],
+      "skin_type": ["all"],
+      "stock": 45,
+      "purchase_link": "https://berber-salonu.com/urun/sac-jeli-guclu"
+    },
+    {
+      "id": "p008",
+      "name": "Yüz Temizleyici",
+      "category": "cilt_bakım",
+      "price": 80.00,
+      "description": "Erkekler için özel formülü ile günlük yüz temizleyici",
+      "suitable_for": ["yüz_temizlik"],
+      "hair_type": ["all"],
+      "skin_type": ["yağlı", "karma", "normal"],
+      "stock": 30,
+      "purchase_link": "https://berber-salonu.com/urun/yuz-temizleyici"
+    }
+  ]
+}
